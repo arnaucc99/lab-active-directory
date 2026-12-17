@@ -14,6 +14,8 @@ permisos y compruebo que el control de acceso funciona.
 
 ## Pasos
 ### 1. Configuración de red del servidor
+Abrimos la conexión de red "Windows + R > ncpa.cpl" > clic derecho al adaptador > propiedades > TCP/IPv4.
+Y aplicamos los valores de la imagen.
 ![IP estática del servidor](HomeLabAD/01-ip-estatica-servidor.png)
 
 ### 2. Instalación del rol y creación del dominio
