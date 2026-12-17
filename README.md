@@ -14,13 +14,23 @@ permisos y compruebo que el control de acceso funciona.
 
 ## Pasos
 ### 1. Configuración de red del servidor
-Abrimos la conexión de red "Windows + R > ncpa.cpl" > clic derecho al adaptador > propiedades > TCP/IPv4.
-Y aplicamos los valores de la imagen.
+Abrimos "Conexiones de red" o "Windows + R > ncpa.cpl". Clic derecho al adaptador > propiedades > TCP/IPv4.
+Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS preferido". Como en la siguiente imagen:
+
 ![IP estática del servidor](HomeLabAD/01-ip-estatica-servidor.png)
 
 ### 2. Instalación del rol y creación del dominio
+Dentro del Administrador del servidor vamos a: Administrar > Agregar roles y características.
+Seleccionamos "siguiente" hasta "roles del servidor" y marcamos "Servicios de dominio de Active Directory" (aceptamos agregar características).
+Instalamos y cerramos el asistente.
+
 ![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG) 
+
+Dentro del Administrador del servidor vamos a la bandera amarilla de las notificaciones. Seleccionamos "Promover este servidor a controlador de dominio". Seleccionamos "Agregar un nuevo "
+
 ![Creación del dominio](HomeLabAD/03-creacion-dominio.PNG)
+
+
 ![Verificación](HomeLabAD/04-verificacion-dominio.PNG)
 
 ### 3. Unidad organizativa, usuarios y grupo
