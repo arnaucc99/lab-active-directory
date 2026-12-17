@@ -17,30 +17,30 @@ permisos y compruebo que el control de acceso funciona.
 ![IP estática del servidor](HomeLabAD/01-ip-estatica-servidor.png)
 
 ### 2. Instalación del rol y creación del dominio
-![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.png)
-![Creación del dominio](HomeLabAD/03-creacion-dominio.png)
-![Verificación](HomeLabAD/04-verificacion-dominio.png)
+![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG)
+![Creación del dominio](HomeLabAD/03-creacion-dominio.PNG)
+![Verificación](HomeLabAD/04-verificacion-dominio.PNG)
 
 ### 3. Unidad organizativa, usuarios y grupo
-![OU](HomeLabAD/05-unidad-organizativa.png)
-![Usuarios](HomeLabAD/06-usuarios.png)
-![Grupo](HomeLabAD/07-grupo.png)
+![OU](HomeLabAD/05-unidad-organizativa.PNG)
+![Usuarios](HomeLabAD/06-usuarios.PNG)
+![Grupo](HomeLabAD/07-grupo.PNG)
 
 ### 4. Carpeta compartida y permisos
 [Explica qué permisos configuraste y por qué]
-![Permisos](HomeLabAD/08-carpeta-compartida-permisos.png)
+![Permisos](HomeLabAD/08-carpeta-compartida-permisos.PNG)
 
 ### 5. Cliente: red y unión al dominio
-![IP del cliente](HomeLabAD/09-ip-estatica-cliente.png)
+![IP del cliente](HomeLabAD/09-ip-estatica-cliente.PNG)
 ![Ping](HomeLabAD/10-ping.png)
-![Unión al dominio](HomeLabAD/11-union-dominio.png)
+![Unión al dominio](HomeLabAD/11-union-dominio.PNG)
 
 ### 6. Pruebas de acceso
 **Usuario con permisos:**
-![Login usuario1](HomeLabAD/12-login-usuario1.png)
-![Acceso y creación de archivo](HomeLabAD/13-acceso-carpeta-usuario1.png)
+![Login usuario1](HomeLabAD/12-login-usuario1.PNG)
+![Acceso y creación de archivo](HomeLabAD/13-acceso-carpeta-usuario1.PNG)
 
 **Usuario sin permisos:**
-![Login usuario2](HomeLabAD/14-login-usuario2.png)
-![Acceso denegado](HomeLabAD/15-acceso-denegado-usuario2.png)
+![Login usuario2](HomeLabAD/14-login-usuario2.PNG)
+![Acceso denegado](HomeLabAD/15-acceso-denegado-usuario2.PNG)
 
