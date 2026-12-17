@@ -17,7 +17,7 @@ permisos y compruebo que el control de acceso funciona.
 ![IP estática del servidor](HomeLabAD/01-ip-estatica-servidor.png)
 
 ### 2. Instalación del rol y creación del dominio
-![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG)
+![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG) 
 ![Creación del dominio](HomeLabAD/03-creacion-dominio.PNG)
 ![Verificación](HomeLabAD/04-verificacion-dominio.PNG)
 
