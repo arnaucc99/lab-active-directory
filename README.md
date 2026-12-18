@@ -19,6 +19,7 @@ Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS prefe
 
 ![IP estática del servidor](HomeLabAD/01-ip-estatica-servidor.png)
 
+
 ### 2. Instalación del rol y creación del dominio
 Dentro del Administrador del servidor vamos a: Administrar > Agregar roles y características.
 Seleccionamos "siguiente" hasta "roles del servidor" y marcamos "Servicios de dominio de Active Directory" (aceptamos agregar características).
@@ -26,17 +27,29 @@ Instalamos y cerramos el asistente.
 
 ![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG) 
 
-Ahora, volvemos dentro del Administrador del servidor vamos a la bandera amarilla de las notificaciones. Seleccionamos "Promover este servidor a controlador de dominio". Seleccionamos "Agregar un nuevo bosque". Introducimos el nombre del dominio raiz (en este caso "homelab.local"). 
+Ahora, volvemos dentro del Administrador del servidor vamos a la bandera amarilla de las notificaciones. Seleccionamos "Promover este servidor a controlador de dominio". Seleccionamos "Agregar un nuevo bosque". Introducimos el nombre del dominio raiz (en este caso "homelab.local"). Ponemos una contraseña para el modo de restauración y seleccionamos "siguiente" hasta poder instalar.
 
 ![Creación del dominio](HomeLabAD/03-creacion-dominio.PNG)
 
-Una reiniciado, verificamos 
+Una vez reiniciado, verificamos si podemos acceder usando el dominio y la cuenta administrador. Introducimos "nombre dominio raiz\Administrador" (en este caso "HOMELAB\Administrador").
+
 ![Verificación](HomeLabAD/04-verificacion-dominio.PNG)
 
+
 ### 3. Unidad organizativa, usuarios y grupo
+Volvemos al menú del Administrador del servidor y vamos a: "Herramientas > Usuarios y equipos de Active Directory".
+
+**Crear Unidad Organizativa (OUs):**
+Para crear una nueva Unidad Organizativa (OUs), hacemos clic derecho sobre "el nombre del dominio" > Nuevo > Unidad Organizativa.
+
 ![OU](HomeLabAD/05-unidad-organizativa.PNG)
+
+**Crear usuarios:**
 ![Usuarios](HomeLabAD/06-usuarios.PNG)
+
+**Crear grupos y asignar miembros:**
 ![Grupo](HomeLabAD/07-grupo.PNG)
+
 
 ### 4. Carpeta compartida y permisos
 [Explica qué permisos configuraste y por qué]
