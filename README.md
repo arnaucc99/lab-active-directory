@@ -26,11 +26,11 @@ Instalamos y cerramos el asistente.
 
 ![Rol AD DS](HomeLabAD/02-instalacion-rol-adds.PNG) 
 
-Dentro del Administrador del servidor vamos a la bandera amarilla de las notificaciones. Seleccionamos "Promover este servidor a controlador de dominio". Seleccionamos "Agregar un nuevo "
+Ahora, volvemos dentro del Administrador del servidor vamos a la bandera amarilla de las notificaciones. Seleccionamos "Promover este servidor a controlador de dominio". Seleccionamos "Agregar un nuevo bosque". Introducimos el nombre del dominio raiz (en este caso "homelab.local"). 
 
 ![Creación del dominio](HomeLabAD/03-creacion-dominio.PNG)
 
-
+Una reiniciado, verificamos 
 ![Verificación](HomeLabAD/04-verificacion-dominio.PNG)
 
 ### 3. Unidad organizativa, usuarios y grupo
