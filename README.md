@@ -57,6 +57,15 @@ Clic derecho en la OUs "Grupos" > Nuevo > Grupos. Le asignamos un nombre al nuev
 
 ### 4. Carpeta compartida y permisos
 [Explica qué permisos configuraste y por qué]
+Dentro de la máquina servidor, abrimos el explorador de archivos > C:\ > creamos una carpeta (en este caso la llamamos "Datos_Ventas").
+
+**Configurar permisos de recurso compartido y NTFS:**
+Clic derecho en la carpeta nueva "Datos_Ventas" > Propiedades > pestaña "Compartir" > Uso compartido avanzado. Marcamos "Compartir esta carpeta". Hacemos clic en "Permisos": seleccionamos "Todos" 
+
+Vamos a la pestaña "Seguridad" > Opciones avanzadas. Hacemos clic en "Deshabilitar herencia" > Convertir los permisos heredados en permisos explícitos... .  
+Hacemos clic en "Agregar" > Seleccionar una entidad de seguridad > escribimos "el nombre del grupo" (GRP_Ventas) > Aceptamos.
+Marcamos "Modificar" (esta opción permite permisos de lectura y escritura) y aceptamos todo. 
+
 ![Permisos](HomeLabAD/08-carpeta-compartida-permisos.PNG)
 
 ### 5. Cliente: red y unión al dominio
