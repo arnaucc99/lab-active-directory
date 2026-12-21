@@ -40,14 +40,18 @@ Una vez reiniciado, verificamos si podemos acceder usando el dominio y la cuenta
 Volvemos al menú del Administrador del servidor y vamos a: "Herramientas > Usuarios y equipos de Active Directory".
 
 **Crear Unidad Organizativa (OUs):**
-Para crear una nueva Unidad Organizativa (OUs), hacemos clic derecho sobre "el nombre del dominio" > Nuevo > Unidad Organizativa.
+Para crear una nueva Unidad Organizativa (OUs), hacemos clic derecho sobre "el nombre del dominio" > Nuevo > Unidad Organizativa. Le ponemos un nombre (en este caso, Empresa) y desmarcamos "Proteger contenedor..." (esto permitirá borrarlo de forma más fácil si es necesario). I dentro de la OUs creamos tres sub-OUs: Usuarios, Grupos y Equipos.
 
 ![OU](HomeLabAD/05-unidad-organizativa.PNG)
 
 **Crear usuarios:**
+Clic derecho en la OUs "Usuarios" > Nuevo > Usuario. Creamos al menos un par de usuarios (en este caso Ana Lopez (alopez) y Carlos Ruiz (cruiz)). Asignamos una contraseña a los nuevos usuarios y desmarcamos "el usuario debe cambiar la contraseña..." (para agilizar las pruebas).
+
 ![Usuarios](HomeLabAD/06-usuarios.PNG)
 
 **Crear grupos y asignar miembros:**
+Clic derecho en la OUs "Grupos" > Nuevo > Grupos. Le asignamos un nombre al nuevo grupo (en este caso "GRP_Ventas") y seleccionamos "Ámbito: Global, Tipo: Seguridad". Hacemos doble clic en el grupo nuevo > pestaña "Miembros" > Agregar > escribimos el user de los usuarios que queramos añadir al grupo (en este caso alopez (Ana Lopez)) y Aceptamos.
+
 ![Grupo](HomeLabAD/07-grupo.PNG)
 
 
