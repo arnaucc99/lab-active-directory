@@ -79,8 +79,11 @@ Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS prefe
 
 ![IP del cliente](HomeLabAD/09-ip-estatica-cliente.PNG)
 
+Ahora abrimos el CMD (en el cliente) y hacemos "ping" a la IP del controlador de dominio (DNS) o al nombre de dominio. 
+En este caso: "ping 192.168.10.10" o "ping homelab.local".
 
 ![Ping](HomeLabAD/10-ping-cliente-servidor.PNG)
+
 
 
 ![Unión al dominio](HomeLabAD/11-union-dominio.PNG)
