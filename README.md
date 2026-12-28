@@ -60,9 +60,10 @@ Clic derecho en la OUs "Grupos" > Nuevo > Grupos. Le asignamos un nombre al nuev
 Dentro de la máquina servidor, abrimos el explorador de archivos > C:\ > creamos una carpeta (en este caso la llamamos "Datos_Ventas").
 
 **Configurar permisos de recurso compartido y NTFS:**
-Clic derecho en la carpeta nueva "Datos_Ventas" > Propiedades > pestaña "Compartir" > Uso compartido avanzado. Marcamos "Compartir esta carpeta". Hacemos clic en "Permisos": seleccionamos "Todos" 
+Clic derecho en la carpeta "Datos_Ventas" > Propiedades > pestaña "Compartir" > Uso compartido avanzado. Marcamos "Compartir esta carpeta". Hacemos clic en "Permisos": seleccionamos "Todos" (en grupos y usuarios), damos "Control total" y "Aceptamos" (las restricciones reales las haremos más tarde con NTFS.). 
 
-Vamos a la pestaña "Seguridad" > Opciones avanzadas. Hacemos clic en "Deshabilitar herencia" > Convertir los permisos heredados en permisos explícitos... .  
+Vamos a la pestaña "Seguridad" (en el menú de "Propiedades" de la carpeta) > Opciones avanzadas. Hacemos clic en "Deshabilitar herencia" > "Convertir los permisos heredados en permisos explícitos en este objeto".
+Ahora, en esta misma pestaña, eliminamos los grupos "Usuarios" ((del servidor), (para que nadie sin permisos entre a la carpeta).
 Hacemos clic en "Agregar" > Seleccionar una entidad de seguridad > escribimos "el nombre del grupo" (GRP_Ventas) > Aceptamos.
 Marcamos "Modificar" (esta opción permite permisos de lectura y escritura) y aceptamos todo. 
 
