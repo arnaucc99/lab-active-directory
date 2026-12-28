@@ -75,7 +75,7 @@ Marcamos "Modificar" (esta opción permite permisos de lectura y escritura) y ac
 Ahora abrimos la máquina cliente.
 
 Vamos a "Conexiones de red" o "Windows + R > ncpa.cpl". Clic derecho al adaptador > propiedades > TCP/IPv4.
-Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS preferido". Como en la siguiente imagen:
+Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS preferido" (el DNS debe apuntar a la IP del controlador de dominio (IP máquina servidor)). Como en la siguiente imagen:
 
 ![IP del cliente](HomeLabAD/09-ip-estatica-cliente.PNG)
 
