@@ -80,7 +80,7 @@ Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS prefe
 ![IP del cliente](HomeLabAD/09-ip-estatica-cliente.PNG)
 
 
-![Ping](HomeLabAD/10-ping.png)
+![Ping](HomeLabAD/10-ping-cliente-servidor.PNG)
 
 
 ![Unión al dominio](HomeLabAD/11-union-dominio.PNG)
