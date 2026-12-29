@@ -80,11 +80,13 @@ Y aplicamos los valores de la "Dirección IP", "Máscara de subred" y "DNS prefe
 ![IP del cliente](HomeLabAD/09-ip-estatica-cliente.PNG)
 
 Ahora abrimos el CMD (en el cliente) y hacemos "ping" a la IP del controlador de dominio (DNS) o al nombre de dominio. 
-En este caso: "ping 192.168.10.10" o "ping homelab.local".
+En este caso: "ping 192.168.10.10" o "ping homelab.local". Como podemos ver en la siguiente imagen:
 
 ![Ping](HomeLabAD/10-ping-cliente-servidor.PNG)
 
+Una vez comprobada la conectividad con el dominio, procedemos a la union del cliente al dominio. Para ello, pulsamos "Win + R" > "sysdm.cpl". Vamos a la pestaña "Nombre de equipo" > Cambiar. Seleccionamos "Dominio" > escribimos "el nombre del dominio" (en este caso "homelab.local") > Aceptamos.
 
+Nos pedirá credenciales (Usamos "Administrador" y contraseña del servidor"). Nos aparecera el mensaje "Se unió correctamente al dominio" y reiniciamos la máquina cliente.
 
 ![Unión al dominio](HomeLabAD/11-union-dominio.PNG)
 
