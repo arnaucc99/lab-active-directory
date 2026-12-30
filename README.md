@@ -8,7 +8,7 @@ permisos y compruebo que el control de acceso funciona.
 - Dominio: [homelab.local] | Servidor: [nombre] | Cliente: [nombre]
 
 | Categoría | Elemento/Nombre | Detalle/Configuración | Detalle/Configuración |
-|---|---|---|
+|---|---|---|---|
 | Servidor | [IP] | Controlador de dominio y DNS | Detalle/Configuración |
 | Cliente | [IP] | Equipo unido al dominio | Detalle/Configuración |
 
