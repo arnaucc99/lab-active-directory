@@ -7,10 +7,10 @@ permisos y compruebo que el control de acceso funciona.
 - VirtualBox con dos máquinas virtuales: Windows Server (evaluación) y Windows 11 (evaluación)
 - Dominio: [homelab.local] | Servidor: [nombre] | Cliente: [nombre]
 
-| Categoría | Elemento/Nombre | Detalle/Configuración | 
+| Categoría | Elemento/Nombre | Detalle/Configuración | Detalle/Configuración |
 |---|---|---|
-| Servidor | [IP] | Controlador de dominio y DNS |
-| Cliente | [IP] | Equipo unido al dominio |
+| Servidor | [IP] | Controlador de dominio y DNS | Detalle/Configuración |
+| Cliente | [IP] | Equipo unido al dominio | Detalle/Configuración |
 
 ## Pasos
 ### 1. Configuración de red del servidor
