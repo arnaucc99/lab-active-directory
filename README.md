@@ -86,17 +86,29 @@ En este caso: "ping 192.168.10.10" o "ping homelab.local". Como podemos ver en l
 
 Una vez comprobada la conectividad con el dominio, procedemos a la union del cliente al dominio. Para ello, pulsamos "Win + R" > "sysdm.cpl". Vamos a la pestaña "Nombre de equipo" > Cambiar. Seleccionamos "Dominio" > escribimos "el nombre del dominio" (en este caso "homelab.local") > Aceptamos.
 
-Nos pedirá credenciales (Usamos "Administrador" y contraseña del servidor"). Nos aparecera el mensaje "Se unió correctamente al dominio" y reiniciamos la máquina cliente.
+Nos pedirá credenciales (Usamos "Administrador" y "la contraseña del servidor"). Seguido, nos aparecera el mensaje "Se unió correctamente al dominio" y reiniciamos el cliente.
 
 ![Unión al dominio](HomeLabAD/11-union-dominio.PNG)
 
 
 ### 6. Pruebas de acceso
+Una vez reiniciado haremos las comprobaciones con los dos usuarios que hemos creado anteriormente.
+
 **Usuario con permisos:**
+Primero iniciamos sesión con el usuario1. Deberemos poner  "Nombre_Usuario@Nombre_Dominio" (en este caso "alopez@homelab.local") o "Nombre_Servidor@Nombre_Usuario" (en este caso "HOMELAB@alopez") y con su contraseña asignada anteriormente.
+
 ![Login usuario1](HomeLabAD/12-login-usuario1.PNG)
+
+Una vez dentro, abrimos el explorador de archivos y en la barra de direcciones escribimos "\\Nombre_Equipo_Servidor\Nombre_Carpeta" (\\DC01\Datos_Ventas) o "\\IP_Servidor\Nombre_Carpeta" (en este caso "\\192.168.10.10\Datos_Ventas").
+
+En caso de que este todo bien nos dejara acceder a la carpeta creada. Ahora probamos de crear un archivo de texto (el cual nos debería de dejar porque el usuario se encuentra en el grupo "GRP_Ventas"). Una vez echo, cerramos sesión. 
+
 ![Acceso y creación de archivo](HomeLabAD/13-acceso-carpeta-usuario1.PNG)
 
 **Usuario sin permisos:**
+Ahora iniciamos sesión con el usuario2.
+
 ![Login usuario2](HomeLabAD/14-login-usuario2.PNG)
+
 ![Acceso denegado](HomeLabAD/15-acceso-denegado-usuario2.PNG)
 
