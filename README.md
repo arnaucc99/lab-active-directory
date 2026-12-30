@@ -7,7 +7,7 @@ permisos y compruebo que el control de acceso funciona.
 - VirtualBox con dos máquinas virtuales: Windows Server (evaluación) y Windows 11 (evaluación)
 - Dominio: [homelab.local] | Servidor: [nombre] | Cliente: [nombre]
 
-| Equipo | IP | Función |
+| Categoría | Elemento/Nombre | Detalle/Configuración | 
 |---|---|---|
 | Servidor | [IP] | Controlador de dominio y DNS |
 | Cliente | [IP] | Equipo unido al dominio |
@@ -101,14 +101,16 @@ Primero iniciamos sesión con el usuario1. Deberemos poner  "Nombre_Usuario@Nomb
 
 Una vez dentro, abrimos el explorador de archivos y en la barra de direcciones escribimos "\\Nombre_Equipo_Servidor\Nombre_Carpeta" (\\DC01\Datos_Ventas) o "\\IP_Servidor\Nombre_Carpeta" (en este caso "\\192.168.10.10\Datos_Ventas").
 
-En caso de que este todo bien nos dejara acceder a la carpeta creada. Ahora probamos de crear un archivo de texto (el cual nos debería de dejar porque el usuario se encuentra en el grupo "GRP_Ventas"). Una vez echo, cerramos sesión. 
+En caso de que este todo bien nos dejara acceder a la carpeta creada. Ahora probamos de crear un archivo de texto (nos debería de dejar porque el usuario se encuentra en el grupo "GRP_Ventas"). Una vez echo, cerramos sesión. 
 
 ![Acceso y creación de archivo](HomeLabAD/13-acceso-carpeta-usuario1.PNG)
 
 **Usuario sin permisos:**
-Ahora iniciamos sesión con el usuario2.
+Ahora hacemos la comprobación con el usuario2. Para ello, deberemos de realizar el mismo proceso de inició de sesión que con el usuario1, pero con los datos del usuario2.
 
 ![Login usuario2](HomeLabAD/14-login-usuario2.PNG)
+
+Una vez dentro del escritorio, abrimos el explorador de archivos y en la barra de direcciones escribimos la misma dirección que en el punto anterior con el usuario1. Si esta todo bien, nos deberá de salir un mensaje que nos verificara que tenemos el acceso a la carpeta denegado (ya que este usuario no se encuentra dentro del grupo "GRP_Ventas"). Como en la siguiente imagen:
 
 ![Acceso denegado](HomeLabAD/15-acceso-denegado-usuario2.PNG)
 
