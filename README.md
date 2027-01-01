@@ -10,13 +10,13 @@ permisos y compruebo que el control de acceso funciona.
 | Categoría | Elemento/Nombre | Detalle/Configuración | Notas |
 |---|---|---|---|
 | Dominio | homelab.local | Bosque nuevo | Gestión centralizada de identidades |
-| Servidor | DC01 | Windows Server 2022 | Detalle/Configuración |
-| Cliente | CLI01-Win11 | Equipo unido al dominio | Detalle/Configuración |
-| OU Principal | Empresa | Equipo unido al dominio | Detalle/Configuración |
-| Usuario1 | Ana López (alopez) | Equipo unido al dominio | Detalle/Configuración |
-| Usuario2 | Carlos Ruiz (cruiz) | Equipo unido al dominio | Detalle/Configuración |
-| Grupo | GRP_Ventas | Equipo unido al dominio | Detalle/Configuración |
-| Recurso Compartido | \\DC01\Datos_Ventas | Equipo unido al dominio | Detalle/Configuración |
+| Servidor | DC01 | Windows Server 2022 (IP: 192.168.10.10) | Controlador de dominio y servidor DNS |
+| Cliente | CLI01-Win11 | Windows 11 PRO (IP: 192.168.10.20)  | Apuntando al DNS (192.168.10.10) |
+| OU Principal | Empresa | Contiene sub-OUs: Usuarios, Grupos, Equipos | Estructura jerárquica de objetos |
+| Usuario1 | Ana López (alopez) | Miembro del grupo "GRP_Ventas" | Con acceso de lectura/escritura a carpeta |
+| Usuario2 | Carlos Ruiz (cruiz) | Usuario estándar del dominio (sin grupo) | Usado para validar denegación de acceso |
+| Grupo | GRP_Ventas | Grupo de Seguridad / Ámbito Global | Controla permisos sobre recursos de ventas |
+| Recurso Compartido | \\DC01\Datos_Ventas | Ruta local: "C:\Datos_Ventas" | Compartido: Todos (Control Total) / NTFS: GRP_Ventas (Modificar) |
 
 ## Pasos
 ### 1. Configuración de red del servidor
