@@ -10,8 +10,8 @@ permisos y compruebo que el control de acceso funciona.
 | Categoría | Elemento/Nombre | Detalle/Configuración | Notas |
 |---|---|---|---|
 | Dominio | homelab.local | Bosque nuevo | Gestión centralizada de identidades |
-| Servidor | DC01 | Windows Server 2022 (IP: 192.168.10.10) | Controlador de dominio y servidor DNS |
-| Cliente | CLI01-Win11 | Windows 11 PRO (IP: 192.168.10.20)  | Apuntando al DNS (192.168.10.10) |
+| Servidor | DC01 | Windows Server 2022 (IP:192.168.10.10) | Controlador de dominio y servidor DNS |
+| Cliente | CLI01-Win11 | Windows 11 PRO (IP:192.168.10.20)  | Apuntando al DNS (192.168.10.10) |
 | OU Principal | Empresa | Contiene sub-OUs: Usuarios, Grupos, Equipos | Estructura jerárquica de objetos |
 | Usuario1 | Ana López (alopez) | Miembro del grupo "GRP_Ventas" | Con acceso de lectura/escritura a carpeta |
 | Usuario2 | Carlos Ruiz (cruiz) | Usuario estándar del dominio (sin grupo) | Usado para validar denegación de acceso |
