@@ -9,9 +9,9 @@ permisos y compruebo que el control de acceso funciona.
 
 | Categoría | Elemento/Nombre | Detalle/Configuración | Notas |
 |---|---|---|---|
-| Dominio | homelab.local | Controlador de dominio y DNS | Detalle/Configuración |
-| Servidor | DC01 | Equipo unido al dominio | Detalle/Configuración |
-| Cliente | DC01 | Equipo unido al dominio | Detalle/Configuración |
+| Dominio | homelab.local | Bosque nuevo | Gestión centralizada de identidades |
+| Servidor | DC01 | Windows Server 2022 | Detalle/Configuración |
+| Cliente | CLI01-Win11 | Equipo unido al dominio | Detalle/Configuración |
 | OU Principal | Empresa | Equipo unido al dominio | Detalle/Configuración |
 | Usuario1 | Ana López (alopez) | Equipo unido al dominio | Detalle/Configuración |
 | Usuario2 | Carlos Ruiz (cruiz) | Equipo unido al dominio | Detalle/Configuración |
