@@ -123,3 +123,10 @@ Una vez dentro del escritorio, abrimos el explorador de archivos y en la barra d
 
 
 ## Problemas encontrados y resolución (Troubleshooting)
+### Problema 1. Opción de unión al dominio bloqueada en el cliente Windows 11
+
+
+
+
+### Problema 2. Persistencia de permisos tras revocar acceso a un usuario 
+
