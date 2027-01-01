@@ -120,3 +120,6 @@ Una vez dentro del escritorio, abrimos el explorador de archivos y en la barra d
 
 ![Acceso denegado](HomeLabAD/15-acceso-denegado-usuario2.PNG)
 
+
+
+## Problemas encontrados y resolución (Troubleshooting)
