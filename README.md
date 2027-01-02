@@ -122,7 +122,7 @@ Una vez dentro del escritorio, abrimos el explorador de archivos y en la barra d
 
 
 
-## Problemas encontrados y resolución (Troubleshooting)
+## Problemas encontrados y resolución
 ### Problema 1. Opción de unión al dominio bloqueada en el cliente Windows 11
 
 
