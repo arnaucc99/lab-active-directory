@@ -5,13 +5,13 @@ permisos y compruebo que el control de acceso funciona.
 
 ## Entorno
 - VirtualBox con dos máquinas virtuales: Windows Server (evaluación) y Windows 11 (evaluación)
-- Dominio: [homelab.local] | Servidor: [nombre] | Cliente: [nombre]
+- Dominio: [homelab.local] | Servidor: [DC01] | Cliente: [Cliente01Win11]
 
 | Categoría | Elemento/Nombre | Detalle/Configuración | Notas |
 |---|---|---|---|
 | Dominio | homelab.local | Bosque nuevo | Gestión centralizada de identidades |
 | Servidor | DC01 | Windows Server 2022 (IP:192.168.10.10) | Controlador de dominio y servidor DNS |
-| Cliente | CLI01-Win11 | Windows 11 PRO (IP:192.168.10.20)  | Apuntando al DNS (192.168.10.10) |
+| Cliente | Cliente01Win11 | Windows 11 PRO (IP:192.168.10.20)  | Apuntando al DNS (192.168.10.10) |
 | OU Principal | Empresa | Contiene sub-OUs: Usuarios, Grupos, Equipos | Estructura jerárquica de objetos |
 | Usuario1 | Ana López (alopez) | Miembro del grupo "GRP_Ventas" | Con acceso de lectura/escritura a carpeta |
 | Usuario2 | Carlos Ruiz (cruiz) | Usuario estándar del dominio (sin grupo) | Usado para validar denegación de acceso |
@@ -124,9 +124,11 @@ Una vez dentro del escritorio, abrimos el explorador de archivos y en la barra d
 
 ## Problemas encontrados y resolución
 ### Problema 1. Opción de unión al dominio bloqueada en el cliente Windows 11
-
-
-
+- **Síntoma:** Al intentar unir la máquina cliente a "homelab.local" desde "sysdm.cpl", la opción "Dominio" aparecía deshabilitada y solo permitía configurar un "Grupo de trabajo". 
+- **Causa raíz:** La instalación base de la ISO se había desplegado con la edición Windows 11 Home, la cual carece de soporte nativo para unirse a dominios de Active Directory.
+- **Resolución:** Se realizó una actualización de edición sin reinstalar el sistema operativo ejecutando "slmgr /ipk" desde una consola con privilegios elevados (Administrador) utilizando la clave genérica de instalación de Windows 11 Pro. Tras reiniciar, la opción de dominio quedó habilitada.
 
 ### Problema 2. Persistencia de permisos tras revocar acceso a un usuario 
-
+- **Síntoma:** Tras retirar al usuario de prueba (cruiz) del grupo de seguridad "GRP_Ventas" en el servidor, este seguía pudiendo acceder a la carpeta compartida "\\DC01\Datos_Ventas" desde el cliente.
+- **Causa raíz:** En Active Directory, la pertenencia a grupos se evalúa mediante un token de seguridad (ticket kerberos) que se genera únicamente al iniciar sesión. Mientras la sesión siga activa, el cliente conserva los permisos anteriores en caché.
+- **Resolución:** Se cerró completamente la sesión del usuario en el cliente Windows 11 (sin limitarse a bloquear la pantalla) y se volvió a iniciar sesión para forzar la emisión de un nuevo token kerberos, verificando así que el acceso a la carpeta quedaba correctamente denegado.
